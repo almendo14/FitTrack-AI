@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2563EB</color>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#EFF6FF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="success">#16A34A</color>
+    <color name="danger">#DC2626</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
