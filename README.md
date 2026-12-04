@@ -40,7 +40,7 @@ Aplikasi pelacakan kebugaran (*fitness tracker*) berbasis Android yang dikembang
 
 ## Tangkapan Layar (*Screenshots*)
 
-> *Catatan: Ganti path gambar di bawah ini dengan file screenshot aplikasi yang disimpan di folder repository (misalnya di dalam folder `screenshots/`).*
+
 
 | Halaman Home | Halaman Activity & Summary |
 | :---: | :---: |
